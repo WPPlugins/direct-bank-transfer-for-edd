@@ -10,6 +10,7 @@
  * Requires at least: 5.0
  * Requires PHP: 7.4
  * Requires Plugins: easy-digital-downloads	
+ * Tested up to: 6.9
  * Stable tag: 1.0.0
  * Tags: easy digital downloads, direct bank transfer, payment gateway
  * Requires: Easy Digital Downloads
